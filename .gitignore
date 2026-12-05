@@ -42,3 +42,11 @@ Thumbs.db
 # Generated outputs (created on demand, not committed)
 figs/
 logs/
+results/
+
+# Local Triple-N data, pretrained weights, and generated training artifacts
+/My_own_digital_twin/StimuliNNN/
+/My_own_digital_twin/weight/
+/My_own_digital_twin/triple_n_v4/
+/My_own_digital_twin/feature_map/
+/My_own_digital_twin/readout_*/
